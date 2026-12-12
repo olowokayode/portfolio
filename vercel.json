@@ -1,1 +1,1 @@
-{"cleanUrls":true}
+{"cleanUrls":true,"redirects":[{"source":"/c/search","destination":"/c/pawganix","permanent":true}]}
