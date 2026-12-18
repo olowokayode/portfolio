@@ -1,1 +1,1 @@
-{"cleanUrls":true,"redirects":[{"source":"/c/search","destination":"/c/pawganix","permanent":true}]}
+{"cleanUrls":true,"redirects":[{"source":"/c/search","destination":"/c/pawganix","permanent":true}],"headers":[{"source":"/(img|vid|fonts)/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=31536000, immutable"}]},{"source":"/(style.css|app.js)","headers":[{"key":"Cache-Control","value":"public, max-age=3600, must-revalidate"}]}]}
